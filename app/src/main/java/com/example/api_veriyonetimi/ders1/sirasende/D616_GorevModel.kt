@@ -4,6 +4,6 @@ data class D616_GorevModel(
     val userId: String,
     val id: Int,
     val title: String,
-    val completed: String
+    val completed: Boolean
 
 )
