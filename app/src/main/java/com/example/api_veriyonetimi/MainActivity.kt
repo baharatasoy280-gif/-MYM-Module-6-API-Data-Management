@@ -12,7 +12,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.api_veriyonetimi.ders2.D623_GonderiEkrani
+import com.example.api_veriyonetimi.ders2.sirasende.D625_KullaniciApiService
+
 import com.example.api_veriyonetimi.ui.theme.GR01_MYM_M6_API_VeriYonetimiTheme
+import com.leadercoders.api_veriyonetimi.ders2.alistirma.D625_KullaniciKartiEkrani
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -22,7 +25,8 @@ class MainActivity : ComponentActivity() {
             GR01_MYM_M6_API_VeriYonetimiTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     //Ders 2
-                    D623_GonderiEkrani(modifier = Modifier.padding(innerPadding))
+                 //   D623_GonderiEkrani(modifier = Modifier.padding(innerPadding))
+                    D625_KullaniciKartiEkrani(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
