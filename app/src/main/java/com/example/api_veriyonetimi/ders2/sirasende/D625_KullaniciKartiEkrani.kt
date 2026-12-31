@@ -1,4 +1,3 @@
-
 package com.leadercoders.api_veriyonetimi.ders2.alistirma
 
 import androidx.compose.foundation.layout.Arrangement
@@ -31,7 +30,7 @@ import com.example.api_veriyonetimi.ders2.sirasende.D625_KullaniciViewModel
 @Composable
 fun D625_KullaniciKartiEkrani(
     modifier: Modifier = Modifier,
-    viewModel: D625_KullaniciViewModel= viewModel()
+    viewModel: D625_KullaniciViewModel = viewModel()
 
 ) {
     val kullanici by viewModel.kullanici.collectAsState()
@@ -75,18 +74,7 @@ fun D625_KullaniciKartiEkrani(
                     .padding(22.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Text(
-                    text = "👤",
-                    fontSize = 42.sp
-                )
-                Spacer(modifier = Modifier.height(10.dp))
-                Text(
-                    text = "Henüz kullanıcı verisi çekilmedi.",
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Medium,
-                    textAlign = TextAlign.Center,
-                    color = MaterialTheme.colorScheme.onSecondaryContainer
-                )
+
                 if (yukleniyorMu) {
                     CircularProgressIndicator()
                     Spacer(modifier = Modifier.height(12.dp))
@@ -98,7 +86,7 @@ fun D625_KullaniciKartiEkrani(
                     )
                 } else if (mevcutKullanici != null) {
                     Text(
-                        "Gönderi#${mevcutKullanici.id}",
+                        "${mevcutKullanici.id}",
                         fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
@@ -106,14 +94,14 @@ fun D625_KullaniciKartiEkrani(
                     Spacer(modifier = Modifier.height(8.dp))
 
                     Text(
-                        "Gönderi#${mevcutKullanici.name}",
+                        "${mevcutKullanici.name}",
                         fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        "Gönderi#${mevcutKullanici.username}",
+                        "${mevcutKullanici.username}",
                         fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
@@ -121,12 +109,33 @@ fun D625_KullaniciKartiEkrani(
                     Spacer(modifier = Modifier.height(8.dp))
 
                     Text(
-                        "Gönderi#${mevcutKullanici.email}",
+                        "${mevcutKullanici.email}",
                         fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
 
+
+                } else {
+                    Text(
+                        text = "👤",
+                        fontSize = 42.sp
+                    )
+                    Spacer(modifier = Modifier.height(10.dp))
+                    Text(
+                        text = "Henüz kullanıcı verisi çekilmedi.",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.Medium,
+                        textAlign = TextAlign.Center,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    Surface(
+                        color = Color(0xFFDCFCE7),
+                        shape = MaterialTheme.shapes.small
+                    ) {
+
+                    }
 
                 }
                 Spacer(modifier = Modifier.height(8.dp))
@@ -161,4 +170,3 @@ fun D625_KullaniciKartiEkrani(
         }
     }
 }
-
